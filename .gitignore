@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database locali
+*.sqlite
+
+# File generati
+email_*.eml
+ente_*.csv
+ente_*.pdf
